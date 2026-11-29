@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Prince+Nzubechukwu+Anumba;Software+Engineer+%E2%80%A2+UI%2FUX+Designer;Technical+Educator+%E2%80%A2+Builder+in+Lom%C3%A9+%F0%9F%87%B9%F0%9F%87%AC" alt="Typing intro" />
 
 <p>
-I design and build software that solves real problems — from intuitive user experiences<br/>
+I design and build software that solves real problems<br/>
 to scalable web applications that create impact across Africa.
 </p>
 
